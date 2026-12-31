@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window">#000000</color>
+    <color name="ink">#FFFFFF</color>
+    <color name="ink_dim">#A9AFBA</color>
+    <color name="key_rim_top">#3D4047</color>
+    <color name="key_rim_bottom">#17181B</color>
+    <color name="key_dish_top">#1C1D20</color>
+    <color name="key_dish_bottom">#2B2D32</color>
+</resources>
