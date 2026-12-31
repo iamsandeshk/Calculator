@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+
+    <style name="WidgetRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:baselineAligned">false</item>
+    </style>
+
+    <!-- Sizes are in dp because the keys themselves don't grow with the font setting. -->
+    <style name="WidgetKey">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="WidgetKey.Colour">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">24dp</item>
+    </style>
+
+    <style name="WidgetKey.Small">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_weight">0</item>
+        <item name="android:textSize">17dp</item>
+    </style>
+</resources>

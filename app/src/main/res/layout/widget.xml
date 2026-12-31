@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="vertical"
+    android:padding="10dp"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:baselineAligned="false" android:gravity="center_vertical">
+        <TextView android:id="@+id/kclear" style="@style/WidgetKey.Small" android:background="@drawable/widget_key" android:text="C" android:contentDescription="@string/key_clear"/>
+        <TextView android:id="@+id/kback" style="@style/WidgetKey.Small" android:background="@drawable/widget_key" android:text="⌫" android:contentDescription="@string/key_backspace"/>
+        <LinearLayout android:id="@+id/display" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_vertical|end" android:orientation="vertical" android:paddingEnd="8dp" android:paddingStart="4dp">
+            <TextView android:id="@+id/expression" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="start" android:fontFamily="sans-serif-medium" android:singleLine="true" android:textColor="@color/ink_dim" android:textSize="14sp"/>
+            <TextView android:id="@+id/answer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:autoSizeMaxTextSize="28sp" android:autoSizeMinTextSize="10sp" android:autoSizeTextType="uniform" android:fontFamily="sans-serif-medium" android:gravity="end|center_vertical" android:maxLines="1" android:text="0" android:textColor="@color/ink"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/WidgetRow">
+        <TextView android:id="@+id/k7" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="7"/>
+        <TextView android:id="@+id/k8" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="8"/>
+        <TextView android:id="@+id/k9" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="9"/>
+        <TextView android:id="@+id/kdiv" style="@style/WidgetKey.Colour" android:background="@drawable/widget_key_blue" android:text="÷" android:contentDescription="@string/key_divide"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/WidgetRow">
+        <TextView android:id="@+id/k4" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="4"/>
+        <TextView android:id="@+id/k5" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="5"/>
+        <TextView android:id="@+id/k6" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="6"/>
+        <TextView android:id="@+id/kmul" style="@style/WidgetKey.Colour" android:background="@drawable/widget_key_blue" android:text="×" android:contentDescription="@string/key_multiply"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/WidgetRow">
+        <TextView android:id="@+id/k1" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="1"/>
+        <TextView android:id="@+id/k2" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="2"/>
+        <TextView android:id="@+id/k3" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="3"/>
+        <TextView android:id="@+id/ksub" style="@style/WidgetKey.Colour" android:background="@drawable/widget_key_blue" android:text="−" android:contentDescription="@string/key_minus"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/WidgetRow">
+        <TextView android:id="@+id/k0" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="0"/>
+        <TextView android:id="@+id/kdot" style="@style/WidgetKey" android:background="@drawable/widget_key" android:text="." android:contentDescription="@string/key_point"/>
+        <TextView android:id="@+id/keq" style="@style/WidgetKey.Colour" android:background="@drawable/widget_key_green" android:text="=" android:contentDescription="@string/key_equals"/>
+        <TextView android:id="@+id/kadd" style="@style/WidgetKey.Colour" android:background="@drawable/widget_key_blue" android:text="+" android:contentDescription="@string/key_plus"/>
+    </LinearLayout>
+</LinearLayout>

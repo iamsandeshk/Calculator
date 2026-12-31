@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window">#FFFFFF</color>
+    <color name="ink">#0D0D0F</color>
+    <color name="ink_dim">#5D616A</color>
+    <color name="key_rim_top">#FDFDFD</color>
+    <color name="key_rim_bottom">#CDCDD1</color>
+    <color name="key_dish_top">#DEDEE1</color>
+    <color name="key_dish_bottom">#F3F3F5</color>
+    <color name="blue_rim_top">#5AA4FF</color>
+    <color name="blue_rim_bottom">#1748A8</color>
+    <color name="blue_dish_top">#1C58C9</color>
+    <color name="blue_dish_bottom">#3A82E8</color>
+    <color name="green_rim_top">#6FD486</color>
+    <color name="green_rim_bottom">#1A6B2E</color>
+    <color name="green_dish_top">#207F38</color>
+    <color name="green_dish_bottom">#2F984A</color>
+    <color name="launcher_background">#F4F4F6</color>
+</resources>

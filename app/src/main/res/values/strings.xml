@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="widget_description">A small keypad that calculates on your home screen</string>
+    <string name="key_divide">Divide</string>
+    <string name="key_multiply">Multiply</string>
+    <string name="key_minus">Minus</string>
+    <string name="key_plus">Plus</string>
+    <string name="key_point">Decimal point</string>
+    <string name="key_equals">Equals</string>
+    <string name="key_clear">Clear</string>
+    <string name="key_backspace">Backspace</string>
+</resources>
